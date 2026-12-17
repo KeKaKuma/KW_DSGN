@@ -6,19 +6,9 @@ window.KW_PORTFOLIO.SHOWREEL_CLIPS = [
     title: "The Ordinary — Clinical Formulations 3D Glass"
   },
   {
-    src: "assets/video/goodbaby-intro.mov",
+    src: "assets/video/goodbaby-intro.mp4",
     poster: "assets/img/p14.jpg",
     title: "Goodbaby — Brand Refresh Motion Film"
-  },
-  {
-    src: "assets/video/joyoung-table.mp4",
-    poster: "assets/img/poster-joyoung.png",
-    title: "Joyoung — Interactive Concept Store Display"
-  },
-  {
-    src: "assets/video/lycra-display.mp4",
-    poster: "assets/img/poster-lycra.png",
-    title: "LYCRA dualFX — Rotated Screen Retail Installation"
   }
 ];
 
@@ -31,11 +21,11 @@ window.KW_PORTFOLIO.PROJECTS = [
     year: "2026",
     cover: "assets/img/lelabo-web-cover.jpg",
     summary:
-      "Designing the localized China official brand website for Le Labo across desktop and mobile. Built to preserve the brand’s signature Grasse–New York wabi-sabi minimalism while delivering a seamless localized experience—spanning Classic & City Exclusive fragrance storytelling (Myrrhe 55 Shanghai), personalized bottle label preview, an interactive boutique locator, and direct bridges into Le Labo’s WeChat ecosystem.",
+      "Designing Le Labo’s localized official brand site for China. Operating without direct e-commerce, the site is crafted to strengthen brand presence, boost SEO & GEO visibility, and channel high-intent traffic to the brand’s sole official online store in Mainland China (its WeChat Mini Program)—all while preserving Le Labo’s signature Grasse–New York wabi-sabi minimalism.",
     meta: [
-      { label: "Role", value: "UI/UX Manager" },
+      { label: "Role", value: "UI/UX Designer" },
       { label: "Company", value: "The Estée Lauder Companies" },
-      { label: "Deliverables", value: "Responsive Brand Site (Desktop & Mobile), Store Locator, Editorial UX" },
+      { label: "Deliverables", value: "Responsive Brand Site (Desktop & Mobile)" },
       { label: "Year", value: "2026" }
     ],
     media: [
@@ -72,16 +62,58 @@ window.KW_PORTFOLIO.PROJECTS = [
     ]
   },
   {
-    slug: "the-ordinary",
+    slug: "le-labo",
     num: "002",
+    title: "Le Labo",
+    category: "WeChat Flagship",
+    year: "2023–26",
+    cover: "assets/img/lelabo-cover.jpg",
+    summary:
+      "Contributed to the 0–1 buildout of Le Labo China’s official WeChat Mini-Program flagship store. Owned the UX design and delivery of core feature iterations—including the Fresh Blending Refill O2O reservation experience, Random Act of Kindness gifting flow, homepage refresh, and bespoke tube engraving, bottle label, and box customization—shaping a cohesive brand language that drives retention and loyalty.",
+    meta: [
+      { label: "Role", value: "UI/UX Designer" },
+      { label: "Company", value: "The Estée Lauder Companies" },
+      { label: "Deliverables", value: "New feature iteration" },
+      { label: "Year", value: "2023–26" }
+    ],
+    media: [
+      {
+        type: "image",
+        src: "assets/img/lelabo-1.jpg",
+        alt: "Le Labo Online Flagship Store Overview",
+        theme: "dark"
+      },
+      {
+        type: "image",
+        src: "assets/img/lelabo-2.jpg",
+        alt: "Le Labo Fresh Blending Service Reservation O2O Experience",
+        theme: "dark"
+      },
+      {
+        type: "image",
+        src: "assets/img/lelabo-3.jpg",
+        alt: "Le Labo Customization for Tube, Bottle and Box",
+        theme: "dark"
+      },
+      {
+        type: "image",
+        src: "assets/img/lelabo-4.jpg",
+        alt: "Le Labo Random Act of Kindness — Send a Gift to a Friend",
+        theme: "dark"
+      }
+    ]
+  },
+  {
+    slug: "the-ordinary",
+    num: "003",
     title: "The Ordinary",
     category: "WeChat Flagship",
     year: "2025",
-    cover: "assets/img/p31.jpg",
+    cover: "assets/img/the-ordinary-cover.jpg",
     summary:
-      "Designing the first China flagship WeChat Mini-Program for The Ordinary. Grounded in the brand’s ‘Clinical Formulations with Integrity’ philosophy, the project balanced global minimalist direction with localized Chinese skincare discovery, ingredient education, and regimen building—validated through consumer testing with 8 target users.",
+      "Contributed to the 0–1 design of The Ordinary’s WeChat Mini Program to drive brand awareness ahead of its official China entry. Owned the UX design and ran usability testing with 8 target consumers, translating insights into actionable experience optimizations. Shaped clear, educational narratives and experiences that turned complex skincare knowledge into approachable everyday decisions.",
     meta: [
-      { label: "Role", value: "UI/UX Manager" },
+      { label: "Role", value: "UI/UX Designer" },
       { label: "Company", value: "The Estée Lauder Companies" },
       { label: "Deliverables", value: "Research, UX Flows, UI System, Launch MVP" },
       { label: "Year", value: "2025" }
@@ -100,14 +132,6 @@ window.KW_PORTFOLIO.PROJECTS = [
         src: "assets/img/p31.jpg",
         alt: "The Ordinary WeChat Mini-Program Flagship Interface Screens",
         caption: "China Flagship WeChat Mini-Program Screens"
-      },
-      {
-        type: "video",
-        src: "assets/video/ordinary-demo.mov",
-        poster: "assets/img/poster-ordinary-demo.png",
-        caption: "Interactive Prototype — Build Your Regimen Flow",
-        fit: "contain",
-        theme: "white"
       },
       {
         type: "quote",
@@ -153,53 +177,11 @@ window.KW_PORTFOLIO.PROJECTS = [
     ]
   },
   {
-    slug: "le-labo",
-    num: "003",
-    title: "Le Labo",
-    category: "WeChat Flagship",
-    year: "2023–2026",
-    cover: "assets/img/lelabo-cover.jpg",
-    summary:
-      "Contributed to the 0–1 buildout of Le Labo China’s official WeChat Mini-Program flagship store. Owned the UX design and delivery of core feature iterations—including the Fresh Blending Refill O2O reservation experience, Random Act of Kindness gifting flow, homepage refresh, and bespoke tube engraving, bottle label, and box customization—shaping a cohesive brand language that drives retention and loyalty.",
-    meta: [
-      { label: "Role", value: "UI/UX Manager" },
-      { label: "Company", value: "The Estée Lauder Companies" },
-      { label: "Deliverables", value: "0–1 Flagship WMP, O2O Reservation, Gifting & Customization" },
-      { label: "Year", value: "2023–2026" }
-    ],
-    media: [
-      {
-        type: "image",
-        src: "assets/img/lelabo-1.jpg",
-        alt: "Le Labo Online Flagship Store Overview",
-        theme: "dark"
-      },
-      {
-        type: "image",
-        src: "assets/img/lelabo-2.jpg",
-        alt: "Le Labo Fresh Blending Service Reservation O2O Experience",
-        theme: "dark"
-      },
-      {
-        type: "image",
-        src: "assets/img/lelabo-3.jpg",
-        alt: "Le Labo Customization for Tube, Bottle and Box",
-        theme: "dark"
-      },
-      {
-        type: "image",
-        src: "assets/img/lelabo-4.jpg",
-        alt: "Le Labo Random Act of Kindness — Send a Gift to a Friend",
-        theme: "dark"
-      }
-    ]
-  },
-  {
     slug: "ipsa",
     num: "004",
     title: "IPSA",
     category: "Online Counseling",
-    year: "2024",
+    year: "2021",
     cover: "assets/img/p09.jpg",
     summary:
       "A two-month end-to-end UX/UI initiative building IPSA’s Online Counseling Tool across both consumer WeChat Mini-Program and Beauty Consultant iPad/mobile platforms. Engineered to deliver a seamless OMO ‘co-creating recipe’ experience—turning skin diagnosis and 1-on-1 video consultation into sustained long-term engagement.",
@@ -275,124 +257,8 @@ window.KW_PORTFOLIO.PROJECTS = [
     ]
   },
   {
-    slug: "elc-data-lake",
-    num: "005",
-    title: "ELC Data Lake",
-    category: "Design System",
-    year: "2024",
-    cover: "assets/img/elc-cover.jpg",
-    summary:
-      "A unified enterprise Data & Insight portal enabling teams across all Estée Lauder Companies China brands to explore real-time online sales performance across Tmall, JD, Douyin, and DTC channels. Collaborated closely with the data team to define visual specifications, cross-platform component libraries, and reusable report templates.",
-    meta: [
-      { label: "Role", value: "UI/UX Manager" },
-      { label: "Company", value: "The Estée Lauder Companies" },
-      { label: "Deliverables", value: "Desktop & WMP Design System, Report Templates" },
-      { label: "Year", value: "2024" }
-    ],
-    media: [
-      {
-        type: "image",
-        src: "assets/img/elc-cover.jpg",
-        alt: "ELC Data Lake Dashboard Desktop and Mobile Portal",
-        caption: "One-Stop Data & Insight Portal — Desktop & Mini-Program"
-      },
-      {
-        type: "quote",
-        kicker: "Enterprise Design Architecture",
-        text: "Unleashing the power of multi-brand sales intelligence with a scalable component library spanning desktop dashboards and executive WeChat Mini-Programs.",
-        items: [
-          {
-            title: "Cross-Channel Clarity",
-            desc: "Unified Daily Topline reporting across Tmall, JD, Douyin, multi-platform, and finance views."
-          },
-          {
-            title: "Tokenized Color Scale",
-            desc: "Systematic Primary, Secondary, Semantic Status, Neutral, and Data Gradient tokens."
-          },
-          {
-            title: "Complex Data Controls",
-            desc: "Engineered full interaction states for time range pickers, searchable selectors, switches, and pagination."
-          },
-          {
-            title: "Template Governance",
-            desc: "Delivered standardized report templates accelerating downstream engineering development."
-          }
-        ]
-      },
-      {
-        type: "image",
-        src: "assets/img/p34.jpg",
-        alt: "ELC Data Lake Color and Typography Design Library",
-        caption: "Design Library — Semantic Color & Typography Tokens",
-        fit: "contain",
-        padded: true,
-        theme: "white"
-      },
-      {
-        type: "image",
-        src: "assets/img/p36.jpg",
-        alt: "ELC Data Lake Time and Input Selectors",
-        caption: "Design Library — Time, Date & Searchable Selectors",
-        fit: "contain",
-        padded: true,
-        theme: "white"
-      },
-      {
-        type: "image",
-        src: "assets/img/p37.jpg",
-        alt: "ELC Data Lake Switch Steps Pagination Components",
-        caption: "Design Library — Switches, Steppers & Pagination",
-        fit: "contain",
-        padded: true,
-        theme: "white"
-      }
-    ]
-  },
-  {
-    slug: "mac-trend-hub",
-    num: "006",
-    title: "M.A.C Trend Hub",
-    category: "WeChat Concept",
-    year: "2023",
-    cover: "assets/img/p25.jpg",
-    summary:
-      "WeChat Mini-Program Store Concept Design built to reignite M.A.C Cosmetics’ trendsetting artistry equity and inspire a new generation of beauty fans. Combined editorial lookbooks, interactive color-wheel shade pickers, livestreaming stages, and gamified social incentives inside a high-contrast dark-mode aesthetic.",
-    meta: [
-      { label: "Role", value: "Conceptual & UX Designer" },
-      { label: "Client", value: "M.A.C Cosmetics" },
-      { label: "Deliverables", value: "User Research, Store Concept, Interactive UX" },
-      { label: "Year", value: "2023" }
-    ],
-    media: [
-      {
-        type: "image",
-        src: "assets/img/p25.jpg",
-        alt: "M.A.C Trend Hub Dark Mode UI Showcase",
-        caption: "M.A.C Trend Hub — Editorial Lookbook, Color Wheel & Livestream",
-        theme: "dark"
-      },
-      {
-        type: "video",
-        src: "assets/video/mac-demo.mov",
-        poster: "assets/img/poster-mac-demo.png",
-        caption: "Live Interaction Demo — Now Trending Swipes & Shade Discovery",
-        fit: "contain",
-        theme: "dark"
-      },
-      {
-        type: "image",
-        src: "assets/img/p24.jpg",
-        alt: "M.A.C Trend Hub Concept Overview",
-        caption: "Store Concept Ideation & Core User Flows",
-        fit: "contain",
-        padded: true,
-        theme: "dark"
-      }
-    ]
-  },
-  {
     slug: "adidas-originals",
-    num: "007",
+    num: "005",
     title: "Adidas Originals",
     category: "Tmall Flagship",
     year: "2020",
@@ -444,57 +310,8 @@ window.KW_PORTFOLIO.PROJECTS = [
     ]
   },
   {
-    slug: "goodbaby",
-    num: "008",
-    title: "Goodbaby",
-    category: "eCommerce Visual Guide",
-    year: "2020",
-    cover: "assets/img/p14.jpg",
-    summary:
-      "Comprehensive eCommerce visual refresh for Goodbaby, China’s leading infants & children’s products brand. Reimagined the brand’s Tmall look and feel around three pillars—Modern, Clean, Flexible—introducing bold kinetic typography and playful product-integrated category banners tailored to young parents.",
-    meta: [
-      { label: "Role", value: "Visual & UI/UX Designer" },
-      { label: "Studio", value: "STAND Studio" },
-      { label: "Deliverables", value: "Brand Refresh, Homepage UI, Tmall Visual Guide" },
-      { label: "Year", value: "2020" }
-    ],
-    media: [
-      {
-        type: "image",
-        src: "assets/img/p14.jpg",
-        alt: "Goodbaby Bold Red Brand Typography System",
-        caption: "Refreshed Brand Typography — Modern, Clean, Flexible"
-      },
-      {
-        type: "video",
-        src: "assets/video/goodbaby-intro.mov",
-        poster: "assets/img/p14.jpg",
-        caption: "Brand Refresh Kinetic Intro Film",
-        theme: "dark"
-      },
-      {
-        type: "image",
-        src: "assets/img/p15.jpg",
-        alt: "Goodbaby CARE OUTDOOR HOME FASHION Category Banners",
-        caption: "Category Iconography — CARE / OUTDOOR / HOME / FASHION",
-        fit: "contain",
-        padded: true,
-        theme: "white"
-      },
-      {
-        type: "image",
-        src: "assets/img/p16.jpg",
-        alt: "Goodbaby Desktop and Mobile Tmall Flagship Store",
-        caption: "Responsive Tmall Flagship Storefront — Desktop & Mobile",
-        fit: "contain",
-        padded: true,
-        theme: "white"
-      }
-    ]
-  },
-  {
     slug: "johnnie-walker",
-    num: "009",
+    num: "006",
     title: "Johnnie Walker",
     category: "D11 Campaign",
     year: "2019",
@@ -523,6 +340,55 @@ window.KW_PORTFOLIO.PROJECTS = [
         src: "assets/img/p40.jpg?v=2",
         alt: "Johnnie Walker Expanding Brand Territory to Chinese Millennials",
         natural: true
+      }
+    ]
+  },
+  {
+    slug: "goodbaby",
+    num: "007",
+    title: "Goodbaby",
+    category: "eCommerce Visual Guide",
+    year: "2018",
+    cover: "assets/img/p14.jpg",
+    summary:
+      "Comprehensive eCommerce visual refresh for Goodbaby, China’s leading infants & children’s products brand. Reimagined the brand’s Tmall look and feel around three pillars—Modern, Clean, Flexible—introducing bold kinetic typography and playful product-integrated category banners tailored to young parents.",
+    meta: [
+      { label: "Role", value: "Graphic Designer" },
+      { label: "Studio", value: "STAND Studio" },
+      { label: "Deliverables", value: "Brand Refresh, Homepage UI, Tmall Visual Guide" },
+      { label: "Year", value: "2018" }
+    ],
+    media: [
+      {
+        type: "image",
+        src: "assets/img/p14.jpg",
+        alt: "Goodbaby Bold Red Brand Typography System",
+        caption: "Refreshed Brand Typography — Modern, Clean, Flexible"
+      },
+      {
+        type: "video",
+        src: "assets/video/goodbaby-intro.mp4",
+        poster: "assets/img/p14.jpg",
+        caption: "Brand Refresh Kinetic Intro Film",
+        theme: "dark"
+      },
+      {
+        type: "image",
+        src: "assets/img/p15.jpg",
+        alt: "Goodbaby CARE OUTDOOR HOME FASHION Category Banners",
+        caption: "Category Iconography — CARE / OUTDOOR / HOME / FASHION",
+        fit: "contain",
+        padded: true,
+        theme: "white"
+      },
+      {
+        type: "image",
+        src: "assets/img/p16.jpg",
+        alt: "Goodbaby Desktop and Mobile Tmall Flagship Store",
+        caption: "Responsive Tmall Flagship Storefront — Desktop & Mobile",
+        fit: "contain",
+        padded: true,
+        theme: "white"
       }
     ]
   }

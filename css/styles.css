@@ -812,6 +812,7 @@ button:focus-visible .roll__char-clone,
 .projects__year {
   grid-column: 12 / 13;
   justify-self: end;
+  white-space: nowrap;
   font-variant-numeric: tabular-nums;
   transition: opacity 0.35s var(--ease-out-expo);
 }
