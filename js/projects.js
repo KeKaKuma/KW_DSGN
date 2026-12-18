@@ -19,7 +19,7 @@ window.KW_PORTFOLIO.PROJECTS = [
     title: "Le Labo China Brand Site",
     category: "Web Design",
     year: "2026",
-    cover: "assets/img/lelabo-web-cover.jpg",
+    cover: "assets/img/lelabo-web-cover.jpg?v=2",
     summary:
       "Designing Le Labo’s localized official brand site for China. Operating without direct e-commerce, the site is crafted to strengthen brand presence, boost SEO & GEO visibility, and channel high-intent traffic to the brand’s sole official online store in Mainland China (its WeChat Mini Program)—all while preserving Le Labo’s signature Grasse–New York wabi-sabi minimalism.",
     meta: [
@@ -31,31 +31,31 @@ window.KW_PORTFOLIO.PROJECTS = [
     media: [
       {
         type: "image",
-        src: "assets/img/lelabo-web-1.jpg",
+        src: "assets/img/lelabo-web-1.jpg?v=2",
         alt: "Le Labo China Brand Site — Santal 33 Product Detail & Personalization (Desktop & Mobile)",
         theme: "dark"
       },
       {
         type: "image",
-        src: "assets/img/lelabo-web-2.jpg",
+        src: "assets/img/lelabo-web-2.jpg?v=2",
         alt: "Le Labo China Brand Site — Classic Collection Fragrance Gallery",
         theme: "dark"
       },
       {
         type: "image",
-        src: "assets/img/lelabo-web-3.jpg",
+        src: "assets/img/lelabo-web-3.jpg?v=2",
         alt: "Le Labo China Brand Site — Myrrhe 55 Shanghai City Exclusive Editorial Page",
         theme: "dark"
       },
       {
         type: "image",
-        src: "assets/img/lelabo-web-4.jpg",
+        src: "assets/img/lelabo-web-4.jpg?v=2",
         alt: "Le Labo China Brand Site — Interactive Boutique Store Locator",
         theme: "dark"
       },
       {
         type: "image",
-        src: "assets/img/lelabo-web-5.jpg",
+        src: "assets/img/lelabo-web-5.jpg?v=2",
         alt: "Le Labo China Brand Site — Brand Manifesto Page",
         theme: "dark"
       }
@@ -67,7 +67,7 @@ window.KW_PORTFOLIO.PROJECTS = [
     title: "Le Labo",
     category: "WeChat Flagship",
     year: "2023–26",
-    cover: "assets/img/lelabo-cover.jpg",
+    cover: "assets/img/lelabo-cover.jpg?v=2",
     summary:
       "Contributed to the 0–1 buildout of Le Labo China’s official WeChat Mini-Program flagship store. Owned the UX design and delivery of core feature iterations—including the Fresh Blending Refill O2O reservation experience, Random Act of Kindness gifting flow, homepage refresh, and bespoke tube engraving, bottle label, and box customization—shaping a cohesive brand language that drives retention and loyalty.",
     meta: [
@@ -79,25 +79,25 @@ window.KW_PORTFOLIO.PROJECTS = [
     media: [
       {
         type: "image",
-        src: "assets/img/lelabo-1.jpg",
+        src: "assets/img/lelabo-1.jpg?v=2",
         alt: "Le Labo Online Flagship Store Overview",
         theme: "dark"
       },
       {
         type: "image",
-        src: "assets/img/lelabo-2.jpg",
+        src: "assets/img/lelabo-2.jpg?v=2",
         alt: "Le Labo Fresh Blending Service Reservation O2O Experience",
         theme: "dark"
       },
       {
         type: "image",
-        src: "assets/img/lelabo-3.jpg",
+        src: "assets/img/lelabo-3.jpg?v=2",
         alt: "Le Labo Customization for Tube, Bottle and Box",
         theme: "dark"
       },
       {
         type: "image",
-        src: "assets/img/lelabo-4.jpg",
+        src: "assets/img/lelabo-4.jpg?v=2",
         alt: "Le Labo Random Act of Kindness — Send a Gift to a Friend",
         theme: "dark"
       }
@@ -262,7 +262,7 @@ window.KW_PORTFOLIO.PROJECTS = [
     title: "Adidas Originals",
     category: "Tmall Flagship",
     year: "2020",
-    cover: "assets/img/p19.jpg?v=2",
+    cover: "assets/img/p19.jpg?v=3",
     summary:
       "Category-focused Tmall Flagship Store revamp for Adidas Originals—translating street heritage and hype sneaker drop culture into an editorial, dark-framed mobile shopping experience. Delivered design language definition, flagship UI/UX, and modular Tmall & ISV functional guidelines.",
     meta: [
@@ -274,7 +274,7 @@ window.KW_PORTFOLIO.PROJECTS = [
     media: [
       {
         type: "image",
-        src: "assets/img/p19.jpg?v=2",
+        src: "assets/img/p19.jpg?v=3",
         alt: "Adidas Originals Tmall Flagship Editorial and UI",
         caption: "Editorial Streetwear Direction & Tmall Flagship Interface",
         theme: "white"
@@ -289,7 +289,7 @@ window.KW_PORTFOLIO.PROJECTS = [
       },
       {
         type: "image",
-        src: "assets/img/p18.jpg?v=2",
+        src: "assets/img/p18.jpg?v=3",
         alt: "Adidas Originals Design Guidelines Overview",
         caption: "Design Language Research & ISV Functional Guidelines",
         tags: [
@@ -315,7 +315,7 @@ window.KW_PORTFOLIO.PROJECTS = [
     title: "Johnnie Walker",
     category: "D11 Campaign",
     year: "2019",
-    cover: "assets/img/p40.jpg?v=2",
+    cover: "assets/img/p40.jpg?v=3",
     summary:
       "Double 11 integrated re-branding campaign expanding Johnnie Walker’s territory to Chinese millennials. Combined celebrity storytelling, a 45-second launch film, playful Douyin short-video challenges, limited-edition bottle packaging, and a WeChat-centric UGC community mini-program to drive organic sharing and sales.",
     meta: [
@@ -327,17 +327,17 @@ window.KW_PORTFOLIO.PROJECTS = [
     media: [
       {
         type: "image",
-        src: "assets/img/p39.jpg?v=2",
+        src: "assets/img/p39.jpg?v=3",
         alt: "Johnnie Walker Whisky D11 Campaign Overview"
       },
       {
         type: "image",
-        src: "assets/img/p41.jpg?v=2",
+        src: "assets/img/p41.jpg?v=3",
         alt: "Johnnie Walker WeChat Centric Activation and Douyin UGC"
       },
       {
         type: "image",
-        src: "assets/img/p40.jpg?v=2",
+        src: "assets/img/p40.jpg?v=3",
         alt: "Johnnie Walker Expanding Brand Territory to Chinese Millennials",
         natural: true
       }
