@@ -140,7 +140,7 @@ window.KW_PORTFOLIO.PROJECTS = [
       },
       {
         type: "image",
-        src: "assets/img/p31.jpg",
+        src: "assets/img/p31.jpg?v=2",
         alt: "The Ordinary WeChat Mini-Program Flagship Interface Screens",
         caption: "China Flagship WeChat Mini-Program Screens"
       },
