@@ -507,6 +507,7 @@ function renderCaseStudy(slug) {
     if (item.theme === "white") card.classList.add("case__media-card--white");
     if (item.theme === "lab") card.classList.add("case__media-card--lab");
     if (item.fit === "contain") card.classList.add("case__media-card--contain");
+    if (item.trimEdge) card.classList.add("case__media-card--trim-edge");
     if (item.natural) card.classList.add("case__media-card--natural");
     if (item.padded) card.classList.add("case__media-card--pad");
 

@@ -1165,6 +1165,13 @@ button:focus-visible .roll__char-clone,
   object-fit: contain;
 }
 
+.case__media-card--trim-edge video {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  clip-path: inset(0 3px 2px 0);
+}
+
 .case__media-card--natural {
   aspect-ratio: auto;
 }

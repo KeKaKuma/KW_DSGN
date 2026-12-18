@@ -296,6 +296,7 @@ window.KW_PORTFOLIO.PROJECTS = [
         poster: "assets/img/poster-adidas-demo.png",
         caption: "Live Tmall Mobile Storefront — Nite Jogger Drop Experience",
         fit: "contain",
+        trimEdge: true,
         theme: "white"
       },
       {
