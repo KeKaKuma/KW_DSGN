@@ -385,12 +385,11 @@ window.KW_PORTFOLIO.PROJECTS = [
         theme: "dark"
       },
       {
-        type: "image",
-        src: "assets/img/p15.jpg",
-        alt: "Goodbaby CARE OUTDOOR HOME FASHION Category Banners",
+        type: "video",
+        src: "assets/video/goodbaby-p15.mp4",
+        poster: "assets/img/poster-goodbaby-p15.jpg",
         caption: "Category Iconography — CARE / OUTDOOR / HOME / FASHION",
         fit: "contain",
-        padded: true,
         theme: "white"
       },
       {
