@@ -9,6 +9,11 @@ window.KW_PORTFOLIO.SHOWREEL_CLIPS = [
     src: "assets/video/goodbaby-intro.mp4",
     poster: "assets/img/p14.jpg",
     title: "Goodbaby — Brand Refresh Motion Film"
+  },
+  {
+    src: "assets/video/lelabo-web.mp4",
+    poster: "assets/img/poster-lelabo-web.jpg",
+    title: "Le Labo China — Official Brand Site"
   }
 ];
 
@@ -30,32 +35,38 @@ window.KW_PORTFOLIO.PROJECTS = [
     ],
     media: [
       {
+        type: "video",
+        src: "assets/video/lelabo-web.mp4",
+        poster: "assets/img/poster-lelabo-web.jpg",
+        theme: "dark"
+      },
+      {
         type: "image",
-        src: "assets/img/lelabo-web-1.jpg?v=2",
+        src: "assets/img/lelabo-web-1.jpg?v=3",
         alt: "Le Labo China Brand Site — Santal 33 Product Detail & Personalization (Desktop & Mobile)",
         theme: "dark"
       },
       {
         type: "image",
-        src: "assets/img/lelabo-web-2.jpg?v=2",
+        src: "assets/img/lelabo-web-2.jpg?v=3",
         alt: "Le Labo China Brand Site — Classic Collection Fragrance Gallery",
         theme: "dark"
       },
       {
         type: "image",
-        src: "assets/img/lelabo-web-3.jpg?v=2",
+        src: "assets/img/lelabo-web-3.jpg?v=3",
         alt: "Le Labo China Brand Site — Myrrhe 55 Shanghai City Exclusive Editorial Page",
         theme: "dark"
       },
       {
         type: "image",
-        src: "assets/img/lelabo-web-4.jpg?v=2",
+        src: "assets/img/lelabo-web-4.jpg?v=3",
         alt: "Le Labo China Brand Site — Interactive Boutique Store Locator",
         theme: "dark"
       },
       {
         type: "image",
-        src: "assets/img/lelabo-web-5.jpg?v=2",
+        src: "assets/img/lelabo-web-5.jpg?v=3",
         alt: "Le Labo China Brand Site — Brand Manifesto Page",
         theme: "dark"
       }
