@@ -1,8 +1,8 @@
 window.KW_PORTFOLIO = window.KW_PORTFOLIO || {};
 window.KW_PORTFOLIO.SHOWREEL_CLIPS = [
   {
-    src: "assets/video/ordinary-glass.mp4",
-    poster: "assets/img/poster-ordinary-glass.png",
+    src: "assets/video/ordinary-glass.mp4?v=2",
+    poster: "assets/img/poster-ordinary-glass.png?v=2",
     title: "The Ordinary — Clinical Formulations 3D Glass"
   },
   {
@@ -121,8 +121,8 @@ window.KW_PORTFOLIO.PROJECTS = [
     media: [
       {
         type: "video",
-        src: "assets/video/ordinary-glass.mp4",
-        poster: "assets/img/poster-ordinary-glass.png",
+        src: "assets/video/ordinary-glass.mp4?v=2",
+        poster: "assets/img/poster-ordinary-glass.png?v=2",
         caption: "3D Glass Visual Language — Clinical Minimalism",
         fit: "contain",
         theme: "lab"
