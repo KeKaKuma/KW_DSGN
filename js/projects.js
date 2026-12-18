@@ -292,7 +292,7 @@ window.KW_PORTFOLIO.PROJECTS = [
       },
       {
         type: "video",
-        src: "assets/video/adidas-demo.mov",
+        src: "assets/video/adidas-demo.mp4",
         poster: "assets/img/poster-adidas-demo.png",
         caption: "Live Tmall Mobile Storefront — Nite Jogger Drop Experience",
         fit: "contain",
